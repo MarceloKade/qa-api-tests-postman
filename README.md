@@ -1,4 +1,4 @@
-# 🧪 API QA Testing Project (Postman)
+# API QA Testing Project (Postman)
 
 Projeto de testes de API utilizando **Postman** para validar endpoints REST públicos.
 
@@ -15,7 +15,7 @@ Este projeto demonstra:
 
 ---
 
-# 🚀 Tecnologias utilizadas
+# Tecnologias utilizadas
 
 - Postman
 - API pública JSONPlaceholder
@@ -23,24 +23,30 @@ Este projeto demonstra:
 
 ---
 
-# 📂 Estrutura do projeto
+# Estrutura do projeto
 
-qa-api-tests/
-
-├── collection.json  
-├── environment.json  
-├── README.md  
-└── screenshots/  
- ├── get-users.png  
- ├── create-user.png  
- ├── user-not-found.png  
- └── collection-runner.png
+qa-api-tests-postman/
+│
+│
+├── collections/
+│ └── users-api.postman_collection.json
+│
+├── environments/
+│ └── qa.postman_environment.json
+│
+├── screenshots/
+│ ├── collection-runner-positive.png
+│ ├── collection-runner-negative.png
+│ ├── get-users.png
+│ ├── create-user.png
+│ └── user-not-found.png
+└── README.md
 
 ---
 
-# ✅ Cobertura de testes
+# Cobertura de testes
 
-## 🔹 Testes Positivos
+## Testes Positivos
 
 - ✔️ Listar usuários
 - ✔️ Buscar usuário específico
@@ -56,7 +62,7 @@ qa-api-tests/
 
 ---
 
-# 🌍 Environment
+# Environment
 
 O environment foi configurado para:
 
@@ -72,9 +78,9 @@ Exemplo:
 
 ---
 
-# 📸 Evidências de execução
+# Evidências de execução
 
-## ▶ Collection Runner (Testes positivos)
+## Collection Runner (Testes positivos)
 
 Execução completa da coleção validando fluxos positivos.
 
@@ -82,7 +88,7 @@ Execução completa da coleção validando fluxos positivos.
 
 ---
 
-## ▶ Collection Runner (Testes negativos)
+## Collection Runner (Testes negativos)
 
 Execução validando cenários de erro e respostas inesperadas.
 
@@ -90,7 +96,7 @@ Execução validando cenários de erro e respostas inesperadas.
 
 ---
 
-## ➕ Criar usuário
+## Criar usuário
 
 Validação de criação com retorno de ID.
 
@@ -98,7 +104,7 @@ Validação de criação com retorno de ID.
 
 ---
 
-# 🎯 Objetivo do projeto
+# Objetivo do projeto
 
 Demonstrar conhecimentos básicos de:
 
@@ -110,7 +116,7 @@ Demonstrar conhecimentos básicos de:
 
 ---
 
-# 👨‍💻 Autor
+# Autor
 
 **Marcelo Cardoso Kade**
 
