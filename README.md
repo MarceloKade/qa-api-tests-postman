@@ -25,6 +25,7 @@ Este projeto demonstra:
 
 # Estrutura do projeto
 
+```
 qa-api-tests-postman/
 │
 │
@@ -41,6 +42,7 @@ qa-api-tests-postman/
 │ ├── create-user.png
 │ └── user-not-found.png
 └── README.md
+```
 
 ---
 
